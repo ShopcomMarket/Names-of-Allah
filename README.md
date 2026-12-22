@@ -1,4 +1,4 @@
-<img width="1254" height="1254" alt="Names of Allah - أسماء الله الحسنى" src="https://github.com/user-attachments/assets/73853c1d-d700-447b-98eb-7470303d17a4"
+<img width="1254" height="1254" alt="Names of Allah - أسماء الله الحسنى" src="https://github.com/user-attachments/assets/a5f6885a-79a7-4cf3-9e82-7389b548b976" />
 
 Download link :
 https://www.shopcom.tn/product/names-of-allah/download
